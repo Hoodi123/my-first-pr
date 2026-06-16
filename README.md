@@ -1,9 +1,9 @@
 # My First PR
 
-A sampl project to practise opening pull requests.
+A sample project to practice opening pull requests.
 
-## Fetures
+## Features
 
 - Clean code
 - Easy to read
-- Well documentd
+- Well documented
